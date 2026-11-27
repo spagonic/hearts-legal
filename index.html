@@ -1,57 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Hearts Royal Card Table</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #071D15; color: #F3F6F4; margin: 0; padding: 24px; line-height: 1.6; }
-    main { max-width: 760px; margin: 0 auto; background: #0C221A; border: 1px solid rgba(212,175,55,0.4); border-radius: 16px; padding: 32px; }
-    h1, h2 { color: #D4AF37; }
-    hr { border: none; border-top: 1px solid rgba(212,175,55,0.25); margin: 32px 0; }
-    .meta { color: #B0C4BC; font-size: 0.9rem; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0B251A; color: #F5F5F0; max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.65; }
+    h1 { color: #E2B857; border-bottom: 1px solid #1E543D; padding-bottom: 12px; }
+    h2 { color: #E2B857; margin-top: 28px; }
+    a { color: #8CE0B3; }
+    .meta { color: #A8C5B5; font-size: 0.92rem; }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Privacy Policy — Hearts Royal Card Table</h1>
-    <p class="meta">Last updated: November 27, 2026</p>
+  <h1>Privacy Policy — Hearts Royal Card Table</h1>
+  <p class="meta"><strong>Last updated:</strong> November 27, 2026</p>
 
-    <h2>1. Data We Collect</h2>
-    <p>Hearts Royal Card Table does not require account registration, email addresses, passwords, or personal contact details.</p>
-    <ul>
-      <li><strong>Anonymous Identifier:</strong> Online multiplayer uses Supabase Anonymous Authentication to generate a random UUID identifying your seat and protecting your private hand via Row Level Security.</li>
-      <li><strong>Display Name:</strong> The optional nickname you enter in the lobby is shown to other players at your table during a match.</li>
-      <li><strong>Local Game State:</strong> Offline match progress is stored locally on your device using Android DataStore.</li>
-    </ul>
+  <h2>1. Data We Collect</h2>
+  <p>Hearts Royal Card Table allows you to play as a <strong>Guest</strong> (no registration) or optionally create an <strong>Email Account</strong> to sync your match history across devices.</p>
+  <ul>
+    <li><strong>Account / Anonymous Identifier:</strong> Supabase Authentication stores either an anonymous <code>UUID</code> (Guest) or your optional email address and encrypted password hash.</li>
+    <li><strong>Match History &amp; Display Name:</strong> Your optional nickname and completed match scores/placements (<code>match_history</code>) are stored in PostgreSQL in the EU (<code>eu-west-1</code>) and isolated per user via Row Level Security.</li>
+    <li><strong>Local Game State:</strong> Offline match progress is stored locally on your device using Android DataStore.</li>
+  </ul>
 
-    <h2>2. How We Use Data</h2>
-    <p>Data is used exclusively to provide real-time multiplayer gameplay, matchmaking, reconnection, and offline match resume. We do not sell, rent, or share user data with third-party advertisers or data brokers.</p>
+  <h2>2. How We Use Data</h2>
+  <p>Data is used exclusively to provide real-time multiplayer gameplay, matchmaking, reconnection, match history sync, and offline match resume. We do <strong>not</strong> sell, rent, or share user data with third-party advertisers or data brokers.</p>
 
-    <h2>3. Security</h2>
-    <p>All network communication uses encrypted HTTPS / WSS (TLS). Private card hands are isolated per user via PostgreSQL Row Level Security and server-side validation.</p>
+  <h2>3. Security</h2>
+  <p>All network communication uses encrypted HTTPS / WSS (TLS). Private card hands and match history are isolated per user via PostgreSQL Row Level Security and server-side validation.</p>
 
-    <h2>4. Data Retention &amp; Deletion</h2>
-    <p>Online game rooms and temporary match records are automatically deleted after 24 hours of inactivity. You can delete all local data at any time by clearing app storage or uninstalling the app.</p>
+  <h2>4. Data Retention &amp; Account Deletion</h2>
+  <ul>
+    <li>Online game rooms and temporary match records are automatically deleted after 24 hours of inactivity.</li>
+    <li><strong>In-App Account Deletion:</strong> Open the app &rarr; <strong>Account</strong> &rarr; <strong>Delete Account &amp; Data</strong> to permanently delete your authentication account, match history, and all associated records immediately.</li>
+    <li><strong>Local Data:</strong> You can clear all local offline data at any time by clearing app storage or uninstalling the app.</li>
+    <li><strong>Web Deletion Request:</strong> You can also request full account deletion by contacting the developer via the support email listed on Google Play.</li>
+  </ul>
 
-    <h2>5. Contact</h2>
-    <p>For privacy inquiries or deletion requests, contact the developer via the support email listed on the Google Play Store page.</p>
-
-    <hr />
-
-    <h1>Informativa sulla Privacy — Hearts Tavolo Reale</h1>
-    <p class="meta">Ultimo aggiornamento: 27 Novembre 2026</p>
-
-    <h2>1. Dati raccolti</h2>
-    <p>Hearts non richiede registrazione, email, password né dati anagrafici.</p>
-    <ul>
-      <li><strong>Identificativo anonimo:</strong> Il multiplayer online utilizza Supabase Anonymous Authentication per generare un UUID casuale che identifica il tuo posto al tavolo e protegge la tua mano privata tramite Row Level Security.</li>
-      <li><strong>Nickname:</strong> Il nome opzionale inserito nella lobby viene mostrato agli altri giocatori durante la partita.</li>
-      <li><strong>Stato locale:</strong> I progressi offline sono salvati localmente sul dispositivo tramite Android DataStore.</li>
-    </ul>
-
-    <h2>2. Utilizzo dei dati e Sicurezza</h2>
-    <p>I dati servono esclusivamente al funzionamento del gioco online e offline. Non vendiamo né cediamo dati a terzi o reti pubblicitarie. Tutto il traffico è cifrato via HTTPS / WSS (TLS) e le stanze online inattive vengono eliminate automaticamente dopo 24 ore.</p>
-  </main>
+  <h2>5. Contact</h2>
+  <p>For privacy inquiries or deletion requests, contact the developer via the support email listed on the Google Play Store listing.</p>
 </body>
 </html>
