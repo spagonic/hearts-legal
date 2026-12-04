@@ -14,14 +14,14 @@
 </head>
 <body>
   <h1>Privacy Policy — Hearts Royal Card Table</h1>
-  <p class="meta"><strong>Last updated:</strong> November 27, 2026</p>
+  <p class="meta"><strong>Last updated:</strong> December 4, 2026</p>
 
   <h2>1. Data We Collect</h2>
-  <p>Hearts Royal Card Table allows you to play as a <strong>Guest</strong> (no registration) or optionally create an <strong>Email Account</strong> to sync your match history across devices.</p>
+  <p>Hearts Royal Card Table allows you to play offline as a <strong>Guest</strong> or sign in with your <strong>Google Account</strong> (via Google Sign-In / Android Credential Manager) for online multiplayer and cross-device match history sync.</p>
   <ul>
-    <li><strong>Account / Anonymous Identifier:</strong> Supabase Authentication stores either an anonymous <code>UUID</code> (Guest) or your optional email address and encrypted password hash.</li>
-    <li><strong>Match History &amp; Display Name:</strong> Your optional nickname and completed match scores/placements (<code>match_history</code>) are stored in PostgreSQL in the EU (<code>eu-west-1</code>) and isolated per user via Row Level Security.</li>
-    <li><strong>Local Game State:</strong> Offline match progress is stored locally on your device using Android DataStore.</li>
+    <li><strong>Account / Identifier:</strong> Supabase Authentication stores either an anonymous <code>UUID</code> (Guest) or your Google account identifier, email address, display name, and public Google profile picture URL (<code>avatar_url</code>) when you sign in with Google.</li>
+    <li><strong>Match History &amp; Display Name:</strong> Your nickname, avatar URL, and completed match scores/placements (<code>match_history</code>) are stored in PostgreSQL in the EU (<code>eu-west-1</code>) and isolated per user via Row Level Security.</li>
+    <li><strong>Local Game State:</strong> Offline match progress, your preferred nickname, and local match history are stored on your device using Android DataStore.</li>
   </ul>
 
   <h2>2. How We Use Data</h2>
@@ -32,7 +32,7 @@
 
   <h2>4. Data Retention &amp; Account Deletion</h2>
   <ul>
-    <li>Online game rooms and temporary match records are automatically deleted after 24 hours of inactivity.</li>
+    <li>Online game rooms and temporary match records are automatically deleted after 30 minutes to 24 hours of inactivity.</li>
     <li><strong>In-App Account Deletion:</strong> Open the app &rarr; <strong>Account</strong> &rarr; <strong>Delete Account &amp; Data</strong> to permanently delete your authentication account, match history, and all associated records immediately.</li>
     <li><strong>Local Data:</strong> You can clear all local offline data at any time by clearing app storage or uninstalling the app.</li>
     <li><strong>Web Deletion Request:</strong> You can also request full account deletion by contacting the developer via the support email listed on Google Play.</li>
